@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Abdelaziz Dhouib | Business &amp; Data Analyst</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Portfolio of Abdelaziz Dhouib, Business & Data Analyst and Master's student in Business Analytics at MSB Tunis: data projects in SQL, Python, R and Power BI, internships and skills.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0b0b0b);--ink:light-dark(#0b0b0b,#f2f2f2);--mute:light-dark(#555,#a8a8a8);--line:light-dark(#e3e3e3,#262626);--card:light-dark(#f6f6f6,#151515);--mint:#b8f5d0;--mi:light-dark(#0b0b0b,#b8f5d0)}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Space Grotesk",system-ui,sans-serif;line-height:1.08;margin:0}
+h2{font-size:clamp(30px,4vw,44px);margin-bottom:12px}
+.lead{color:var(--mute);max-width:44em;margin:0 0 32px;font-size:17px}
+a{color:inherit}
+.band{padding-block:clamp(48px,6vw,88px);padding-inline:max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+.btn{display:inline-flex;align-items:center;gap:8px;min-height:46px;padding:0 20px;border:2px solid currentColor;text-decoration:none;font-weight:600;border-radius:6px;background:none;color:inherit;font-size:16px;cursor:pointer;font-family:inherit}
+.btn.solid{background:#0b0b0b;color:var(--mint);border-color:#0b0b0b}
+a:focus-visible,.btn:focus-visible,button:focus-visible{outline:3px solid var(--mi);outline-offset:3px}
+.skip{position:absolute;left:-999px}.skip:focus{left:16px;top:8px;background:var(--bg);padding:8px;z-index:20}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<style>
+nav{position:sticky;top:0;z-index:10;background:var(--bg);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;gap:18px;align-items:center;padding:10px max(5vw,16px);flex-wrap:wrap}
+.brand{display:flex;align-items:center;gap:10px;margin-right:auto;text-decoration:none;font-family:"Space Grotesk",sans-serif;font-weight:700;font-size:18px}
+.mono{display:grid;place-items:center;width:38px;height:38px;border-radius:8px;background:#0b0b0b;color:var(--mint);font:700 15px "Space Grotesk",sans-serif}
+.links{display:flex;gap:18px;overflow-x:auto}
+.links a{text-decoration:none;font-size:15px;padding:10px 0;white-space:nowrap;flex:none}
+.links a:hover{text-decoration:underline}
+nav .btn{min-height:40px;padding:0 16px;font-size:15px}
+@media(max-width:860px){nav .btn{display:none}.links{order:3;width:100%}}
+</style>
+<nav><div class="wrap">
+  <a class="brand" href="#top"><span class="mono">AD</span>Abdelaziz Dhouib</a>
+  <div class="links"><a href="#about">About</a><a href="#projects">Projects</a><a href="#experience">Experience</a><a href="#skills">Skills</a><a href="#contact">Contact</a></div>
+  <a class="btn solid" href="#contact">Let's talk</a>
+</div></nav>
+
+<main id="main">
+<style>
+.hero{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);min-height:min(80vh,740px)}
+.hero .l{background:var(--mint);color:#0b0b0b;padding:clamp(36px,6vw,88px) max(5vw,16px);display:flex;flex-direction:column;justify-content:center;gap:22px}
+.hero h1{font-size:clamp(38px,5.6vw,68px)}
+.hero p{max-width:34em;margin:0;font-size:17px}
+.hero .btn{color:#0b0b0b}.hero .btn.solid{color:var(--mint)}
+.btns{display:flex;flex-wrap:wrap;gap:12px}
+.hs{display:flex;flex-wrap:wrap;gap:28px;padding-top:6px;border-top:2px solid #0b0b0b}
+.hs div{font:700 32px/1 "Space Grotesk",sans-serif;padding-top:14px}
+.hs small{display:block;font:400 14px/1.3 Inter,sans-serif;margin-top:6px;color:#2b2b2b}
+.hero .r{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:20px;padding:clamp(24px,4vw,56px)}
+.hero svg{width:100%;max-width:520px;height:auto}
+.seek{display:flex;gap:12px;align-items:center;border:1px solid var(--line);border-radius:10px;padding:12px 16px;background:var(--card);max-width:520px;width:100%}
+.dot{width:12px;height:12px;border-radius:50%;background:#2fbf71;flex:none;box-shadow:0 0 0 4px rgba(47,191,113,.2)}
+.tagrow{display:flex;flex-wrap:wrap;gap:8px;max-width:520px}
+.tagrow span{font-size:13px;padding:4px 12px;border-radius:99px;border:1px solid var(--line)}
+@media(max-width:860px){.hero{grid-template-columns:1fr}}
+</style>
+<header class="hero" id="top">
+  <div class="l">
+    <h1>Turning business data into clear decisions.</h1>
+    <p>I'm Abdelaziz, a final-year Master's student in Business Analytics at the Mediterranean School of Business (Tunis). I use SQL, Python and R to clean and analyse data, and Power BI and Excel to build dashboards and answer business questions.</p>
+    <div class="btns">
+      <a class="btn solid" href="#projects">Explore my projects</a>
+      <a class="btn" href="#contact">Contact me</a>
+      <a class="btn" href="Abdelaziz_Dhouib_CV.pdf" download>Download CV</a>
+    </div>
+    <div class="hs"><div>7<small>data projects</small></div><div>2<small>internships</small></div><div>3<small>languages</small></div></div>
+  </div>
+  <div class="r">
+    <svg viewBox="0 0 560 420" aria-hidden="true">
+      <ellipse cx="280" cy="402" rx="230" ry="12" fill="currentColor" opacity=".08"/>
+      <rect x="40" y="20" width="480" height="370" rx="18" fill="var(--card)" stroke="var(--line)" stroke-width="2"/>
+      <path d="M58 20h444a18 18 0 0 1 18 18v26H40V38a18 18 0 0 1 18-18z" fill="#0b0b0b"/>
+      <circle cx="66" cy="42" r="6" fill="#b8f5d0"/><circle cx="86" cy="42" r="6" fill="#555"/><circle cx="106" cy="42" r="6" fill="#555"/>
+      <g font-family="Space Grotesk,sans-serif">
+        <rect x="66" y="86" width="130" height="78" rx="10" fill="#b8f5d0"/>
+        <text x="80" y="112" font-size="13" fill="#0b0b0b">Fashion returns</text>
+        <text x="80" y="148" font-size="30" font-weight="700" fill="#0b0b0b">26.4%</text>
+        <rect x="214" y="86" width="130" height="78" rx="10" fill="var(--bg)" stroke="var(--line)"/>
+        <text x="228" y="112" font-size="13" fill="var(--ink)">Churn rate</text>
+        <text x="228" y="148" font-size="30" font-weight="700" fill="var(--ink)">26.9%</text>
+        <rect x="362" y="86" width="132" height="78" rx="10" fill="var(--bg)" stroke="var(--line)"/>
+        <text x="376" y="112" font-size="13" fill="var(--ink)">Model AUC</text>
+        <text x="376" y="148" font-size="30" font-weight="700" fill="var(--ink)">0.941</text>
+      </g>
+      <rect x="66" y="184" width="270" height="180" rx="10" fill="var(--bg)" stroke="var(--line)"/>
+      <text x="86" y="210" font-family="Inter,sans-serif" font-size="12" fill="var(--mute)">Leads: forecast vs actual</text>
+      <path d="M86 330 L126 308 L166 316 L206 280 L246 290 L286 242 L316 226" fill="none" stroke="var(--ink)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M86 340 L126 320 L166 328 L206 294 L246 304 L286 260 L316 248" fill="none" stroke="#2fbf71" stroke-width="3" stroke-dasharray="6 6" stroke-linecap="round"/>
+      <rect x="352" y="184" width="142" height="180" rx="10" fill="var(--bg)" stroke="var(--line)"/>
+      <text x="366" y="210" font-family="Inter,sans-serif" font-size="12" fill="var(--mute)">Churn by contract</text>
+      <rect x="374" y="234" width="22" height="110" rx="3" fill="var(--ink)"/>
+      <rect x="412" y="330" width="22" height="14" rx="3" fill="#2fbf71"/>
+      <rect x="450" y="340" width="22" height="4" rx="2" fill="#2fbf71"/>
+    </svg>
+    <div class="seek"><span class="dot"></span><span><b>Open to opportunities:</b> end-of-studies (PFE) internship in business or data analysis</span></div>
+    <div class="tagrow"><span>SQL</span><span>Python</span><span>R</span><span>Power BI</span><span>Excel</span><span>SAP S/4HANA</span></div>
+  </div>
+</header>
+
+<style>
+.three{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:20px}
+.ab{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:24px}
+.ab h3{font-size:21px;margin-bottom:8px}.ab p{margin:0;color:var(--mute)}
+.ab .ic{width:44px;height:44px;border-radius:10px;background:var(--mint);display:grid;place-items:center;margin-bottom:16px}
+.about-text{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:24px;margin-bottom:36px;font-size:17px}
+.about-text p{margin:0}
+</style>
+<section id="about" class="band"><div class="wrap">
+  <h2>About me</h2>
+  <div class="about-text">
+    <p>I studied business first: a Bachelor's in Business Administration at ISB Sfax, taught entirely in English, with accounting, finance, market analysis and risk management. That's why I look at data through business questions: what's costing money, what's growing and what to do next.</p>
+    <p>My Master's in Business Analytics at MSB added the technical side: machine learning, deep learning, time series and SAP S/4HANA. My internship at BIAT showed me how reporting and processes really work inside a bank.</p>
+  </div>
+  <div class="three">
+    <div class="ab"><div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#0b0b0b" stroke-width="2"><path d="M3 20h18M6 16V9M11 16V5M16 16v-4M21 16V8"/></svg></div><h3>Analytical</h3><p>I clean messy data, test models and check that the numbers hold before drawing a conclusion.</p></div>
+    <div class="ab"><div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#0b0b0b" stroke-width="2"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M8 7V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"/></svg></div><h3>Business-minded</h3><p>Every analysis ends with a recommendation a manager can act on, not just a chart.</p></div>
+    <div class="ab"><div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#0b0b0b" stroke-width="2"><rect x="3" y="3" width="8" height="8" rx="1"/><rect x="13" y="3" width="8" height="5" rx="1"/><rect x="13" y="10" width="8" height="11" rx="1"/><rect x="3" y="13" width="8" height="8" rx="1"/></svg></div><h3>Clear communicator</h3><p>I build dashboards and reports that busy people understand in a few seconds.</p></div>
+  </div>
+</div></section>
+
+<style>
+#projects{background:var(--card);border-block:1px solid var(--line)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,340px),1fr));gap:20px}
+.p{background:var(--bg);border-radius:12px;padding:24px;display:flex;flex-direction:column;gap:12px;border:1px solid var(--line)}
+.p h3{font-size:22px}
+.tags{display:flex;flex-wrap:wrap;gap:6px}
+.tags span{font-size:13px;padding:3px 10px;border-radius:99px;background:var(--card);border:1px solid var(--line)}
+.p .big{font:700 34px/1 "Space Grotesk",sans-serif}
+.p .big small{display:block;font:400 14px/1.4 Inter,sans-serif;color:var(--mute);margin-top:6px}
+.p ul{margin:0;padding-left:18px}.p li{margin-bottom:6px}
+.p .ft{margin-top:auto;display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;padding-top:8px}
+.p .team{font-size:13px;color:var(--mute)}
+.p .code{font-weight:600;text-decoration:none;border-bottom:2px solid var(--mi);padding:6px 0}
+.p.hl{background:var(--mint);color:#0b0b0b;border-color:var(--mint)}
+.p.hl .big small,.p.hl .team{color:#333}.p.hl .code{border-color:#0b0b0b}
+.p.hl .tags span{background:#fff;border-color:#fff}
+</style>
+<section id="projects" class="band"><div class="wrap">
+  <h2>Data analytics projects</h2>
+  <p class="lead">Course and personal projects, each ending with a business recommendation. Code and notebooks are on my <a href="https://github.com/Aziz896-ux" target="_blank" rel="noopener">GitHub</a>.</p>
+  <div class="grid" id="pg"></div>
+</div></section>
+
+<style>
+.wid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:0;border-top:2px solid var(--ink)}
+.wid div{padding:22px 20px 22px 0;border-bottom:1px solid var(--line)}
+.wid h3{font-size:19px;margin-bottom:6px}.wid p{margin:0;color:var(--mute)}
+</style>
+<section class="band"><div class="wrap">
+  <h2>What I do</h2>
+  <p class="lead">The kind of work I can take on from day one.</p>
+  <div class="wid">
+    <div><h3>Data cleaning</h3><p>Duplicates, missing values, wrong formats: fixed before any analysis.</p></div>
+    <div><h3>Dashboards and KPIs</h3><p>Power BI, Excel and Streamlit dashboards that track what matters.</p></div>
+    <div><h3>Forecasting and models</h3><p>Time series and machine learning models, compared and explained.</p></div>
+    <div><h3>Process analysis</h3><p>Reporting needs, BPMN process maps and SAP roles.</p></div>
+  </div>
+</div></section>
+
+<style>
+#experience{background:#0b0b0b;color:#f2f2f2}
+#experience .lead{color:#bbb}
+.tl{list-style:none;margin:0;padding:0;position:relative}
+.tl::before{content:"";position:absolute;left:21px;top:8px;bottom:8px;width:2px;background:#333}
+.tl>li{position:relative;padding:0 0 40px 68px}
+.num{position:absolute;left:0;top:0;width:44px;height:44px;border-radius:50%;background:var(--mint);color:#0b0b0b;display:grid;place-items:center;font:700 17px "Space Grotesk",sans-serif}
+.tl h3{font-size:24px}
+.tl .meta{color:#b8f5d0;margin:6px 0 2px;font-family:"Space Grotesk",sans-serif}
+.tl .area{color:#bbb;font-style:italic;font-size:15px;margin-bottom:14px}
+.tl ul{margin:0;padding-left:18px;max-width:62em}.tl ul li{margin-bottom:8px}
+.tl b{color:#b8f5d0}
+</style>
+<section id="experience" class="band"><div class="wrap">
+  <h2>Experience</h2>
+  <p class="lead">Two internships, in banking and in industry.</p>
+  <ol class="tl">
+    <li><span class="num">1</span>
+      <h3>Business Analyst Intern | BIAT Innovation &amp; Technology</h3>
+      <div class="meta">Jul – Aug 2026</div>
+      <div class="area">SAP reporting and processes · BIAT banking group</div>
+      <ul>
+        <li>Gathered <b>30+ SAP reporting needs</b> from business teams (finance, purchasing, budget, inventory): fields, filters and frequency.</li>
+        <li>Designed <b>6 SAP report mock-ups</b> with their KPIs, and an Excel purchasing dashboard for senior management.</li>
+        <li>Built SAP role matrices for FI, MM and CO (<b>169 roles</b>) and checked <b>11,000+ role-user assignments</b> across 22 bank units.</li>
+        <li>Mapped <b>3 processes in BPMN</b> (Visio): purchase orders, SAP access and signatures, to find friction points.</li>
+      </ul>
+    </li>
+    <li><span class="num">2</span>
+      <h3>HR Marketing and Data Analysis Intern | SOPAL</h3>
+      <div class="meta">Jun – Aug 2024</div>
+      <div class="area">Internal communication and HR marketing · industrial group · end-of-studies project</div>
+      <ul>
+        <li>Structured data on <b>1,000+ employees</b> in Excel (region, job level) and built charts for the HR team.</li>
+        <li>Benchmarked SOPAL's employer brand against Castorama, Carrefour and Leroy Merlin, with improvement ideas.</li>
+        <li>Updated workshop KPI tables and tracked improvement proposals (accepted, rejected, in progress).</li>
+        <li>Thesis "Sustainable HR at SOPAL": benchmark of Grohe, Roca and Jacob Delafon on 7 dimensions, plus a bibliometric analysis of <b>26 Scopus papers</b> in R. Graded with <b>highest honours</b>.</li>
+      </ul>
+    </li>
+  </ol>
+</div></section>
+
+<style>
+.edu{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:20px}
+.edu>div{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:24px}
+.edu h3{font-size:20px}.edu .when{color:var(--mute);margin:6px 0 4px;font-size:15px}
+.edu i{display:block;color:var(--mute);font-size:15px;margin-bottom:10px}
+.edu p{margin:0}
+</style>
+<section id="education" class="band"><div class="wrap">
+  <h2>Education</h2>
+  <p class="lead">Both degrees taught entirely in English.</p>
+  <div class="edu">
+    <div><h3>Master's in Business Analytics</h3><div class="when">Mediterranean School of Business (MSB), Tunis · 2025 – present</div><i>Programme taught entirely in English</i><p><b>Main subjects:</b> Machine Learning, Deep Learning, Agentic AI, Python, Time Series, Data Visualization, SAP S/4HANA</p></div>
+    <div><h3>Bachelor's in Business Administration</h3><div class="when">International School of Business (ISB), Sfax · 2022 – 2025</div><i>Programme taught entirely in English</i><p><b>Main subjects:</b> Accounting and Finance, Market Analysis, Information Systems, Risk Management, E-business</p></div>
+    <div><h3>Certifications</h3><div class="when">Online</div><i>Coursera</i><p>Google Data Analytics Professional Certificate<br>SQL for Data Science</p></div>
+  </div>
+</div></section>
+
+<style>
+#skills{background:var(--card);border-block:1px solid var(--line)}
+.badges{display:flex;flex-wrap:wrap;gap:12px;margin-bottom:40px}
+.bd{display:flex;align-items:center;gap:10px;background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:8px 14px 8px 8px}
+.bd span{display:grid;place-items:center;width:34px;height:34px;border-radius:8px;background:#0b0b0b;color:var(--mint);font:700 13px "Space Grotesk",sans-serif}
+.sk{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,260px),1fr));gap:28px}
+.sk h3{font-size:19px;margin-bottom:12px;padding-bottom:10px;border-bottom:3px solid var(--mi)}
+.sk ul{list-style:none;margin:0;padding:0}.sk li{padding:6px 0;border-bottom:1px solid var(--line)}
+.lang{margin-top:36px;font-size:17px}
+</style>
+<section id="skills" class="band"><div class="wrap">
+  <h2>Skills and tools</h2>
+  <p class="lead">What I use day to day.</p>
+  <div class="badges" id="bd"></div>
+  <div class="sk" id="sk"></div>
+  <p class="lang"><b>Languages:</b> Arabic (native) · French (fluent) · English (fluent)</p>
+</div></section>
+
+<style>
+#contact{background:var(--mint);color:#0b0b0b}
+.ct{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px;align-items:start}
+#contact h2{font-size:clamp(34px,5vw,56px)}
+#contact p{font-size:17px;max-width:32em}
+.cl{list-style:none;margin:0;padding:0;border-top:2px solid #0b0b0b}
+.cl li{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;padding:14px 0;border-bottom:1px solid rgba(0,0,0,.2)}
+.cl .k{font-size:14px;color:#333;display:block}.cl .v{font-weight:600;font-size:17px;overflow-wrap:anywhere}
+.cl .btn{min-height:40px;padding:0 14px;font-size:15px;color:#0b0b0b}
+@media(max-width:760px){.ct{grid-template-columns:1fr}}
+</style>
+<section id="contact" class="band"><div class="wrap ct">
+  <div>
+    <h2>Let's talk</h2>
+    <p>I'm looking for an end-of-studies (PFE) internship in business or data analysis. If you have a role or a project in mind, I'd be happy to hear about it.</p>
+    <div class="btns"><a class="btn solid" href="mailto:abdelaziz.dhouib@msb.tn">Email me</a><a class="btn" href="Abdelaziz_Dhouib_CV.pdf" download>Download CV</a></div>
+  </div>
+  <ul class="cl">
+    <li><div><span class="k">Email</span><span class="v" id="em">abdelaziz.dhouib@msb.tn</span></div><button class="btn" id="cp" type="button">Copy</button></li>
+    <li><div><span class="k">Phone</span><span class="v">+216 53 413 420</span></div><a class="btn" href="tel:+21653413420">Call</a></li>
+    <li><div><span class="k">LinkedIn</span><span class="v">abdelaziz-dhouib</span></div><a class="btn" href="https://www.linkedin.com/in/abdelaziz-dhouib" target="_blank" rel="noopener">Open</a></li>
+    <li><div><span class="k">GitHub</span><span class="v">Aziz896-ux</span></div><a class="btn" href="https://github.com/Aziz896-ux" target="_blank" rel="noopener">Open</a></li>
+  </ul>
+</div></section>
+</main>
+
+<style>
+footer{padding:24px max(5vw,16px);font-size:14px;color:var(--mute);border-top:1px solid var(--line)}
+footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+footer nav{position:static;border:0;background:none;display:flex;gap:16px;flex-wrap:wrap}
+footer a{text-decoration:none}
+</style>
+<footer><div class="wrap"><span>© 2026 Abdelaziz Dhouib</span><nav><a href="#about">About</a><a href="#projects">Projects</a><a href="#experience">Experience</a><a href="#skills">Skills</a><a href="#contact">Contact</a></nav></div></footer>
+
+<script>
+{
+const G="https://github.com/Aziz896-ux/";
+const P=[
+ {t:"CampaignIQ Marketing Dashboard",tags:["Python","Streamlit","Plotly"],big:"8 pages",bs:"dashboard for a marketing director",hl:1,team:"Deep Learning team project",repo:"campaigniq-marketing-dashboard",pts:["Tracks spend, qualified leads, cost per lead, click-through rate and ROAS by channel.","Shows the 14-day lead forecast against actual leads, with filters by channel and campaign type and a budget planner."]},
+ {t:"AI Job Market Analysis",tags:["Python","scikit-learn"],big:"AUC 0.941",bs:"Random Forest, best of 5 tuned models",team:"Machine Learning team project",repo:"ai-job-market-salary-prediction",pts:["Predicted whether 1,696 job offers (US, UK, India) pay above the median salary, with GridSearchCV tuning.","AI-related jobs pay 3.1× more in the US and 2.1× more in the UK."]},
+ {t:"E-commerce Returns Analysis",tags:["Python","Pandas"],big:"26.4%",bs:"Fashion return rate vs 14.2% average",repo:"ecommerce-returns-analysis",pts:["Cleaned 4,260 orders: 60 duplicates, 417 non-numeric prices, 192 missing delivery times, regions standardised.","Returns go above 20% from 6 days of delivery.","Recommended fixing Fashion first (Hijab Sets at 30.5%) and making the return reason mandatory."]},
+ {t:"Retail Sales Analysis",tags:["SQL","PostgreSQL"],big:"40–46%",bs:"of yearly revenue comes in Q4",repo:"sql-retail-sales-analysis",pts:["Cleaned 2,000 transactions and answered 13 business questions with CTEs, window functions and date functions.","The top 5 of 155 customers make 16.3% of sales; ideas: plan for Q4 and test loyalty offers."]},
+ {t:"Netflix Stock Price Forecasting",tags:["R","ARIMA","ETS"],big:"MAPE 10.2%",bs:"ETS, the most accurate model",repo:"netflix-stock-forecasting-r",pts:["10 years of daily prices (2014–2023) turned into 120 monthly points; log transform, ADF and KPSS tests.","Compared ARIMA, SARIMA and ETS; seasonality added nothing."]},
+ {t:"Customer Churn Dashboards",tags:["Power BI","DAX"],big:"46% vs 3%",bs:"churn on monthly vs 2-year contracts",pts:["Analysed 6,687 telecom customers: 26.9% churn rate, 45% of departures due to competitors.","Idea: push customers toward annual contracts."]},
+ {t:"Order-to-Cash in SAP S/4HANA",tags:["SAP SD","Fiori"],big:"8 steps",bs:"full sales cycle, Global Bike case",pts:["Ran the cycle from business partner, inquiry and quotation to sales order, delivery, goods issue, billing and payment.","Fixed incomplete sales documents (plant, storage location, shipping point, route) using the document flow."]}
+];
+document.getElementById('pg').innerHTML=P.map(p=>`<article class="p${p.hl?' hl':''}"><h3>${p.t}</h3><div class="tags">${p.tags.map(x=>`<span>${x}</span>`).join('')}</div><div class="big">${p.big}<small>${p.bs}</small></div><ul>${p.pts.map(x=>`<li>${x}</li>`).join('')}</ul><div class="ft"><span class="team">${p.team||''}</span>${p.repo?`<a class="code" href="${G}${p.repo}" target="_blank" rel="noopener">See the code →</a>`:''}</div></article>`).join('');
+const B=[["SQL","PostgreSQL"],["Py","Python"],["R","R"],["BI","Power BI"],["XL","Excel"],["St","Streamlit"],["SAP","SAP S/4HANA"],["Vi","Visio / BPMN"],["Sa","Stata / SPSS"]];
+document.getElementById('bd').innerHTML=B.map(([a,b])=>`<div class="bd"><span>${a}</span>${b}</div>`).join('');
+const S=[
+ ["Data analysis",["SQL (CTEs, joins, window functions)","Python (Pandas, scikit-learn)","R","Stata, SPSS"]],
+ ["Reporting and BI",["Power BI (dashboards, KPIs)","Streamlit","Excel (pivot tables, VLOOKUP, Power Query)","PowerPoint"]],
+ ["Statistics",["Time series (ARIMA, SARIMA, ETS)","Model evaluation (RMSE, MAPE, AIC, BIC)"]],
+ ["Process analysis",["SAP S/4HANA (SD, FI, MM, CO)","SAP Fiori","BPMN, Microsoft Visio","Business requirements gathering"]]
+];
+document.getElementById('sk').innerHTML=S.map(([h,l])=>`<div><h3>${h}</h3><ul>${l.map(x=>`<li>${x}</li>`).join('')}</ul></div>`).join('');
+const cp=document.getElementById('cp');
+cp.addEventListener('click',async()=>{try{await navigator.clipboard.writeText('abdelaziz.dhouib@msb.tn');cp.textContent='Copied ✓'}catch(e){cp.textContent='Select & copy'}setTimeout(()=>cp.textContent='Copy',2000)});
+}
+</script>
+</body>
+</html>
